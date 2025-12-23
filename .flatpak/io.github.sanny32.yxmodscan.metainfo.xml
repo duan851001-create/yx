@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sanny32.yxmodscan</id>
+  <name>YX ModScan</name>
+  <summary>原星自动Modbus主站工具</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license></project_license>
+  <description>
+    <p>原星自动Modbus主站工具</p>
+  </description>
+  <categories>
+    <category>Network</category>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>modbus</keyword>
+    <keyword>master</keyword>
+    <keyword>client</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">io.github.sanny32.yxmodscan.desktop</launchable>
+</component>

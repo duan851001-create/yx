@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=YX ModScan
+Comment=原星自动Modbus主站工具
+Exec=/app/bin/yxmodscan
+Icon=io.github.sanny32.yxmodscan
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupNotify=true
